@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,Arial,sans-serif;background:#eef2f7;padding:28px}
+.folder{max-width:900px;margin:0 auto;background:#fff;border-radius:14px;box-shadow:0 6px 28px rgba(0,0,0,.12);overflow:hidden}
+.folder-bar{background:#0d4f8b;color:#fff;padding:14px 20px;display:flex;align-items:center;gap:10px;font-weight:600}
+.folder-bar .icon{font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding:24px}
+.tile{border:1px solid #e0e6ee;border-radius:10px;overflow:hidden;background:#f7fafc}
+.tile img{width:100%;display:block}
+.tile .name{padding:10px 14px;font-size:14px;color:#0d4f8b;font-weight:600;border-top:1px solid #e0e6ee}
+.count{padding:0 24px 20px;color:#6b7a8c;font-size:14px}
+</style>
+</head>
+<body>
+  <div class="folder">
+    <div class="folder-bar"><span class="icon">&#128194;</span> screenshots</div>
+    <div class="grid">
+      <div class="tile"><img src="screenshots/navbar_design.png" alt="navbar_design.png"/><div class="name">navbar_design.png</div></div>
+      <div class="tile"><img src="screenshots/signup_form_design.png" alt="signup_form_design.png"/><div class="name">signup_form_design.png</div></div>
+      <div class="tile"><img src="screenshots/login_form_design.png" alt="login_form_design.png"/><div class="name">login_form_design.png</div></div>
+      <div class="tile"><img src="screenshots/launch.png" alt="launch.png"/><div class="name">launch.png</div></div>
+    </div>
+    <div class="count">4 items &mdash; all screenshots in .png format</div>
+  </div>
+</body>
+</html>
